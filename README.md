@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Abdihafith Alinoor Ali 👋
 
-<!--
-**AbdihafithDev/AbdihafithDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student | Java & Python Developer | Data Analytics & Cybersecurity Enthusiast**
 
-Here are some ideas to get you started:
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/abdihafith-alinoor-ali)
+[![Portfolio](https://shields.io)](YOUR_PORTFOLIO_URL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+- 🎓 Studying **Computer Engineering** at **Konya Food & Agriculture University** (Konya, Türkiye).
+- 💻 Building object-oriented applications in **Java** and exploring **Python** for automation and data analysis.
+- 🔐 Passionate about **Cybersecurity**, **Computer Networking**, and **Data Analytics**.
+- 🌍 Languages: English, Swahili, Somali, and learning Turkish.
+- 💼 Open to remote freelance work and technical collaborations.
+
+---
+
+### 🛠️ Tech Stack & Tools
+![Java](https://shields.io)
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+
+---
+
+### 🚀 Featured Projects
+- **Password Generator & Strength Checker (Java):** Built an object-oriented Java tool that generates secure passwords and evaluates password strength against common vulnerabilities.
+- **Data Analytics & Networking Labs:** Hands-on scripts and coursework focused on data processing, network fundamentals, and system security.
+
+---
+
+### 🤝 Connect With Me
+- **LinkedIn:** [linkedin.com/in/abdihafith-alinoor-ali](https://www.linkedin.com/in/abdihafith-alinoor-ali)
+- **Portfolio:** [Visit My Portfolio](YOUR_PORTFOLIO_URL)
