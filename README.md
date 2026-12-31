@@ -2,8 +2,7 @@
 
 **Computer Engineering Student | Java & Python Developer | Data Analytics & Cybersecurity Enthusiast**
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/abdihafith-alinoor-ali)
-[![Portfolio](https://shields.io)](YOUR_PORTFOLIO_URL)
+🔗 **[LinkedIn](https://www.linkedin.com/in/abdihafith-alinoor-ali)** • 🌐 **[Portfolio](YOUR_PORTFOLIO_URL)**
 
 ---
 
@@ -17,10 +16,9 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Java](https://shields.io)
-![Python](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+- **Languages:** Java, Python
+- **Focus Areas:** Object-Oriented Programming (OOP), Data Analytics, Computer Networking, Cybersecurity
+- **Tools:** Git, GitHub
 
 ---
 
