@@ -2,7 +2,7 @@
 
 **Computer Engineering Student | Java & Python Developer | Data Analytics & Cybersecurity Enthusiast**
 
-🔗 **[LinkedIn](https://www.linkedin.com/in/abdihafith-alinoor-ali)** • 🌐 **[Portfolio](YOUR_PORTFOLIO_URL)**
+🔗 **[Connect with me on LinkedIn](https://www.linkedin.com/in/abdihafith-alinoor-ali)**
 
 ---
 
@@ -30,4 +30,3 @@
 
 ### 🤝 Connect With Me
 - **LinkedIn:** [linkedin.com/in/abdihafith-alinoor-ali](https://www.linkedin.com/in/abdihafith-alinoor-ali)
-- **Portfolio:** [Visit My Portfolio](YOUR_PORTFOLIO_URL)
